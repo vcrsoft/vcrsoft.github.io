@@ -1,8 +1,8 @@
 # robots.txt for vcrsoft.com
 # vcrsoft -- AI-native growth consulting for small and midsize businesses
-# $99 paid upfront before interview starts, no refunds for any reason
+# $199 paid upfront before interview starts, no refunds for any reason
 # One month (30 days) to complete it, in as many sessions as you like,
-# no time limit per session; roughly 70 turns in total as a guide
+# no time limit per session; no turn limit
 
 User-agent: *
 Allow: /

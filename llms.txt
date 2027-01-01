@@ -2,22 +2,22 @@
 
 > vcrsoft is AI-native growth consulting for small and midsize businesses.
 > A focused conversation about your business, then a structured growth
-> strategy report. $99 one time, paid before the interview. All sales final.
+> strategy report. $199 one time, paid before the interview. All sales final.
 > You have one month (30 days) to complete the consultation, in as many
 > sessions as you like, with no time limit per session and no need to finish
-> in one sitting. As a rough guide, expect around 70 turns (questions and
-> answers) in total, though the exact number varies. If you are signed out
+> in one sitting. There is no turn limit: as many turns as coverage
+> needs over the month; we finish when coverage is adequate. If you are signed out
 > after a period of inactivity, simply sign back in and resume where you
 > left off.
 
 ## What it is
 
-- Start at https://vcrsoft.pythonanywhere.com/ (choose your industry), pay $99,
+- Start at https://vcrsoft.pythonanywhere.com/ (choose your industry), pay $199,
   then have a focused conversation about how your business wins customers,
   delivers work, and grows — over one month (30 days), in as many sessions
   as you like, with no time limit per session.
 - You get a structured report: a diagnosis, prioritized opportunities, a
-  sequence, a 30-day plan, and measures of success. You review a draft and
+  sequence, a 90-day pilot, and measures of success. You review a draft and
   correct it before anything is final.
 
 ## The Vcrsoft Way
@@ -27,7 +27,7 @@ Every consultation follows five steps (see https://vcrsoft.com/framework.html):
 2. Diagnose the growth problem
 3. Identify AI-enabled solutions
 4. Prioritize opportunities (value, feasibility, cost, risk, time to benefit)
-5. Deliver an actionable strategy (sequence, 30-day plan, measures of success)
+5. Deliver an actionable strategy (sequence, 90-day pilot, measures of success)
 
 Separately, the conversation moves through six business phases (see https://vcrsoft.com/phases.html): business baseline; goals and constraints;
 growth engine; economics and operations; diagnosis depth; validation and
