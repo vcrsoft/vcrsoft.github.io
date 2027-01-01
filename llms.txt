@@ -9,7 +9,9 @@
 > in one sitting. There is no turn limit: as many turns as coverage
 > needs over the month; we finish when coverage is adequate. If you are signed out
 > after a period of inactivity, simply sign back in and resume where you
-> left off.
+> left off. If you need to go and fetch information or evidence, you can
+> hold in the same session or pause, log out and resume later within the
+> month — your place is saved.
 
 ## What it is
 
@@ -28,9 +30,8 @@ Every consultation follows six phases (see https://vcrsoft.com/framework.html):
 2. Diagnosis
 3. Opportunities
 4. Ranking (value, feasibility, cost, risk, time to benefit)
-5. 90-day pilot and report (sequence, 90-day pilot, measures of success)
-
-The six phases are baseline; diagnosis (constraints, leaks, levers); opportunities; ranking; 90-day pilot; report (see https://vcrsoft.com/framework.html).
+5. 90-day pilot (discussed and agreed with the owner: Days 1-30 steps, 31-60 run, 61-90 judge stop/continue/scale)
+6. Report (a summary of the consultation; draft reviewed before final)
 
 ## Pages
 
