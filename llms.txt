@@ -1,6 +1,7 @@
 # vcrsoft.com
 
-> vcrsoft is AI-native growth consulting for small and midsize businesses.
+> vcrsoft is AI growth consulting for small and midsize businesses:
+> we help you use AI to grow your business.
 > A focused conversation about your business, then a structured growth
 > strategy report. $199 one time, paid before the interview. All sales final.
 > You have one month (30 days) to complete the consultation, in as many
@@ -22,16 +23,14 @@
 
 ## The Vcrsoft Way
 
-Every consultation follows five steps (see https://vcrsoft.com/framework.html):
-1. Understand the business
-2. Diagnose the growth problem
-3. Identify AI-enabled solutions
-4. Prioritize opportunities (value, feasibility, cost, risk, time to benefit)
-5. Deliver an actionable strategy (sequence, 90-day pilot, measures of success)
+Every consultation follows six phases (see https://vcrsoft.com/framework.html):
+1. Baseline
+2. Diagnosis
+3. Opportunities
+4. Ranking (value, feasibility, cost, risk, time to benefit)
+5. 90-day pilot and report (sequence, 90-day pilot, measures of success)
 
-Separately, the conversation moves through six business phases (see https://vcrsoft.com/phases.html): business baseline; goals and constraints;
-growth engine; economics and operations; diagnosis depth; validation and
-priorities.
+The six phases are baseline; diagnosis (constraints, leaks, levers); opportunities; ranking; 90-day pilot; report (see https://vcrsoft.com/framework.html).
 
 ## Pages
 
@@ -74,3 +73,5 @@ bots: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, anthropic-ai,
 Claude-Web, Claude-SearchBot, Google-Extended, FacebookBot,
 meta-externalagent, meta-externalagents, PerplexityBot, Perplexity-User,
 Applebot-Extended, CCBot, cohere-ai, Bytespider.
+
+The Vcrsoft Way is six phases in sequence: baseline (existing operations, workflows, conventional IT solutions and AI usage/experience, thoroughly — as long as coverage needs), diagnosis (constraints, leaks, levers through an AI lens), opportunities (AI solutions only — there is always an AI angle; at least three AI workflows discussed in depth, at most five, one at a time), ranking (top three), 90-day pilot (discussed and agreed with the owner: Days 1-30 steps, 31-60 run, 61-90 judge stop/continue/scale), and report (a summary of the consultation, draft reviewed before final). Price $199 one time, all sales final. One month to complete over as many sessions as needed; no turn limit and no time limit. Starting requires picking a vertical, then a subvertical (no general option), and a company domain.com email address (no Gmail/Yahoo or personal addresses).
