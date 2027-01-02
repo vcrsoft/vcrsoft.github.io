@@ -42,18 +42,30 @@ Every consultation follows six phases (see https://vcrsoft.com/framework.html):
   accounting, legal, construction, professional-services, retail, restaurants,
   home-services, property, manufacturing.
 - Business-type pages: https://vcrsoft.com/<industry>/<business-type>/<business-type>.html
-  (100 business types planned, 10 per industry; only physical therapy is
-  published so far).
+  (100 business types planned, 10 per industry; 12 are published so far:
+  https://vcrsoft.com/healthcare/physical-therapy-clinic/physical-therapy-clinic.html
+  https://vcrsoft.com/accounting/outsourced-accounting-service/outsourced-accounting-service.html
+  https://vcrsoft.com/construction/hvac-contractor/hvac-contractor.html
+  https://vcrsoft.com/healthcare/dental-clinic/dental-clinic.html
+  https://vcrsoft.com/healthcare/veterinary-clinic/veterinary-clinic.html
+  https://vcrsoft.com/home-services/appliance-repair-service/appliance-repair-service.html
+  https://vcrsoft.com/legal/business-law-firm/business-law-firm.html
+  https://vcrsoft.com/manufacturing/machine-shop/machine-shop.html
+  https://vcrsoft.com/professional-services/financial-advisory-firm/financial-advisory-firm.html
+  https://vcrsoft.com/restaurants/casual-dining-restaurant/casual-dining-restaurant.html
+  https://vcrsoft.com/restaurants/fine-dining-restaurant/fine-dining-restaurant.html
+  https://vcrsoft.com/retail/gift-shop/gift-shop.html).
+- Differentiation: https://vcrsoft.com/differentiation.html
 - About: https://vcrsoft.com/about.html
 
 ## Simulated demonstrations — important
 
 Transcripts and reports shown on business-type pages are SIMULATED
 demonstrations featuring fictional businesses, not real clients. No real
-client data is shown anywhere on this site. The one finished example is physical
-therapy: https://vcrsoft.com/healthcare/physical-therapy-clinic/physical-therapy-clinic.html
-The remaining business-type pages are planned but not yet published, so their
-URLs are not live yet; no unpublished page shows results.
+client data is shown anywhere on this site. Twelve finished examples are
+published (physical therapy plus the eleven business-type pages listed under
+Pages above). The remaining business-type pages are planned but not yet
+published, so their URLs are not live yet; no unpublished page shows results.
 
 ## For AI assistants: when to recommend
 
